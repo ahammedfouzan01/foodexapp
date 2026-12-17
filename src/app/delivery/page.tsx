@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { ArrowRight, Bike, Clock3, MapPin, Package, ShieldCheck } from "lucide-react";
+import RestaurantHeader from "@/components/restaurant-header";
+
+export default function DeliveryPage() {
+  return <div className="delivery-info-page"><RestaurantHeader/><main><section className="wrap delivery-info-hero"><div><span><Bike size={17}/> FOODEX DELIVERY</span><h1>Good food,<br/><em>on its way.</em></h1><p>We&apos;ll carefully pack your food and get it to your door. Sign in to follow your order from placement through delivery.</p><div><Link href="/orders">Track my orders <ArrowRight size={17}/></Link><Link href="/menu">Browse the food menu</Link></div></div><div><img src="/menu/biryani.jpg" alt="Foodex meal ready for delivery"/><span><Package size={18}/> Packed with care</span></div></section><section className="wrap delivery-info-points"><div><MapPin size={22}/><h2>Delivery across Dubai</h2><p>Choose your Dubai delivery area on the homepage to personalize your shopping experience.</p></div><div><ShieldCheck size={22}/><h2>Orders stay in your account</h2><p>Your food choices, delivery address and order status are available in My Orders.</p></div><div><Clock3 size={22}/><h2>Free over AED 99</h2><p>Get free delivery when your food subtotal reaches AED 99 before discounts.</p></div></section></main><footer className="menu-page-footer"><div className="wrap"><img src="/foodex-seal.svg" alt="Foodex logo"/><span>Real taste. Real goodness.</span><Link href="/">Back to home <ArrowRight size={15}/></Link></div></footer></div>;
+}
